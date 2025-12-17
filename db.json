@@ -1,0 +1,11 @@
+{
+  "customers": [
+    {
+      "firstname": "melhaoui",
+      "lastname": "ibrahim amine",
+      "identityRef": "ibrahim@test.com",
+      "username": "ibrahim_melhaoui",
+      "id": 4
+    }
+  ]
+}

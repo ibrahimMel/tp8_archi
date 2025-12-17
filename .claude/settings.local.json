@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rd /s /q tp1)",
+      "Bash(npx create-react-app tp1)"
+    ]
+  }
+}
